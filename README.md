@@ -21,3 +21,4 @@ streamlit run app.py
 
 
 ## 🌐 Live Demo
+https://abhishekgupta121-delivery-time-predictor-ml-app-qplroo.streamlit.app/
