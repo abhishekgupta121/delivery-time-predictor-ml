@@ -20,5 +20,7 @@ pip install -r requirements.txt
 streamlit run app.py
 
 
-## 🌐 Live Demo
-https://abhishekgupta121-delivery-time-predictor-ml-app-qplroo.streamlit.app/
+## 🚀 Live Demo
+
+👉 [Click here to open the app](https://abhishekgupta121-delivery-time-predictor-ml-app-qplroo.streamlit.app/)
+
